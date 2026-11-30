@@ -1,10 +1,10 @@
 module github.com/mashiike/shimesaba
 
-go 1.24.0
+go 1.26
 
 require (
 	github.com/Songmu/flextime v0.1.0
-	github.com/aws/aws-lambda-go v1.50.0
+	github.com/aws/aws-lambda-go v1.55.1
 	github.com/fatih/color v1.18.0
 	github.com/fujiwara/logutils v1.1.2
 	github.com/handlename/ssmwrap/v2 v2.2.5
