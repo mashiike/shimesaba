@@ -50,8 +50,8 @@ github.com/kylelemons/godebug v1.1.0 h1:RPNrshWIDI6G2gRW9EHilWtl7Z6Sb1BR0xunSBf0
 github.com/kylelemons/godebug v1.1.0/go.mod h1:9/0rRGxNHcop5bhtWyNeEfOS8JIWk580+fNqagV/RAw=
 github.com/lmittmann/tint v1.1.2 h1:2CQzrL6rslrsyjqLDwD11bZ5OpLBPU+g3G/r5LSfS8w=
 github.com/lmittmann/tint v1.1.2/go.mod h1:HIS3gSy7qNwGCj+5oRjAutErFBl4BzdQP6cJZ0NfMwE=
-github.com/mackerelio/mackerel-client-go v0.37.3 h1:ZwTYuYAuw95iriKXkNUR0Mea72hPoe0co97rjIHB/H0=
-github.com/mackerelio/mackerel-client-go v0.37.3/go.mod h1:NhftEa+AZ0c5wwaXs71QHkPd8C1pLHoz+apMSXJSYvU=
+github.com/mackerelio/mackerel-client-go v0.49.0 h1:QS1VsisFK3BvI27FrL4mypqCpZn0SZ3R/e5FiERIGes=
+github.com/mackerelio/mackerel-client-go v0.49.0/go.mod h1:zPdPZuuSrKOcWPpsW4aiMi+XubuvQqqPzPuAT/YE+/E=
 github.com/mattn/go-colorable v0.1.14 h1:9A9LHSqF/7dyVVX6g0U9cwm9pG3kP9gSzcuIPHPsaIE=
 github.com/mattn/go-colorable v0.1.14/go.mod h1:6LmQG8QLFO4G5z1gPvYEzlUgJ2wF+stgPZH1UqBm1s8=
 github.com/mattn/go-isatty v0.0.20 h1:xfD0iDuEKnDkl03q4limB+vH+GxLEtL/jb4xVJSWWEY=
