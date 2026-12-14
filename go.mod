@@ -1,6 +1,6 @@
 module github.com/mashiike/shimesaba
 
-go 1.26
+go 1.26.10
 
 require (
 	github.com/Songmu/flextime v0.1.0
@@ -10,7 +10,7 @@ require (
 	github.com/handlename/ssmwrap/v2 v2.2.5
 	github.com/hashicorp/go-version v1.9.0
 	github.com/kayac/go-config v0.7.0
-	github.com/mackerelio/mackerel-client-go v0.37.3
+	github.com/mackerelio/mackerel-client-go v0.49.0
 	github.com/shogo82148/go-retry v1.3.1
 	github.com/stretchr/testify v1.12.1
 	github.com/urfave/cli/v2 v2.27.7
